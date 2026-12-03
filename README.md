@@ -21,6 +21,7 @@ I engineer secure software delivery pipelines, supply-chain security tooling, an
 | Project | Domain | Highlights |
 | :--- | :--- | :--- |
 | [**SCA-Ai-Guard**](https://github.com/ChamalBandara/SCA-Ai-Guard) | DevSecOps & AI Security | Reachability-aware SCA & AI Security CLI scanner with OSV.dev lookup, Python AST import reachability, OWASP LLM static checks, CycloneDX 1.5 SBOM, SARIF 2.1.0, optional Gemini triage, and GitHub Actions CI (Gitleaks + Trivy). |
+| [**secure-pipeline-blueprint**](https://github.com/ChamalBandara/secure-pipeline-blueprint) | Terraform & DevSecOps CI/CD | End-to-end Secure SDLC blueprint: GCP Terraform (keyless OIDC WIF, Cloud Run v2, immutable Artifact Registry), OPA Conftest Policy-as-Code, Semgrep, Gitleaks, Trivy zero-CVE container hardening, CycloneDX SBOM, reusable GitHub Actions & Jenkinsfile. |
 | [**CVEs**](https://github.com/ChamalBandara/CVEs) | Vulnerability Research | Multi-language open-source CVE triage and vulnerability research notes spanning Java, Python, PHP, and Ruby. |
 | [**Jenkins-Sonarqube-Docker**](https://github.com/ChamalBandara/Jenkins-Sonarqube-Docker) | CI/CD & SAST | Containerised CI/CD workflow integrating Jenkins pipelines with SonarQube static code analysis and Docker. |
 | [**job-hunting-interview-app-**](https://github.com/ChamalBandara/job-hunting-interview-app-) | Full-Stack Engineering | TypeScript application centralising job search tracking and interview workflows. |
