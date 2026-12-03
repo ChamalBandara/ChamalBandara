@@ -2,6 +2,8 @@
 
 **DevOps, DevSecOps & AI Security Engineer** · MSc Artificial Intelligence · United Kingdom
 
+[LinkedIn](https://www.linkedin.com/in/chamalbandara) · [GitHub](https://github.com/ChamalBandara)
+
 I engineer secure software delivery pipelines, supply-chain security tooling, and AI/LLM security controls—combining hands-on **Application Security & SCA vulnerability research**, **Cloud & CI/CD operations (GCP, Jenkins, GitHub Actions, Docker)**, and **applied AI security**.
 
 ---
